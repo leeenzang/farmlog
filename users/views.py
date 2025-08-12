@@ -42,7 +42,7 @@ class LogoutView(APIView):
         request.user.auth_token.delete()
         return Response(status=status.HTTP_200_OK)
     
-# 회원 정보 수정
+# 회원 정보 조회/수정
 class UserMeView(APIView):
     permission_classes = [IsAuthenticated]
 
